@@ -1,0 +1,45 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    xmlns:tools="http://schemas.android.com/tools"
+4    package="expo.modules.modelfile" >
+5
+6    <uses-sdk android:minSdkVersion="24" />
+7
+8    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+8-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:4:5-77
+8-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:4:22-74
+9    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+9-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:5:5-87
+9-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:5:22-84
+10    <uses-permission android:name="android.permission.WAKE_LOCK" />
+10-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:6:5-68
+10-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:6:22-65
+11    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+11-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:7:5-76
+11-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:7:22-73
+12    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+12-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:8:5-86
+12-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:8:22-83
+13
+14    <application>
+14-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:10:5-20:19
+15
+16        <!-- Allows llama.rn to link to vendor Adreno OpenCL drivers -->
+17        <uses-native-library
+17-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:12:9-14:40
+18            android:name="libOpenCL.so"
+18-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:13:13-40
+19            android:required="false" />
+19-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:14:13-37
+20
+21        <service
+21-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:16:9-19:40
+22            android:name="expo.modules.modelfile.EdgeComputeWorkerService"
+22-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:17:13-75
+23            android:exported="false"
+23-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:19:13-37
+24            android:foregroundServiceType="dataSync" />
+24-->C:\Users\gupta\Desktop\EdgeAnaLyzer\app-code\modules\model-file\android\src\main\AndroidManifest.xml:18:13-53
+25    </application>
+26
+27</manifest>
