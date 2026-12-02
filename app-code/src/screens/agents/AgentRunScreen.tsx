@@ -775,6 +775,24 @@ export const AgentRunScreen: React.FC<Props> = ({
                     scrollRef.current?.scrollToEnd({ animated: true })
                 }
             >
+
+                {/* Submitted Prompt / Request */}
+                {Boolean(run.inputs?.brief || run.inputs?.prompt || run.inputs?.query) && (
+                    <View style={styles.card}>
+                        <Text style={styles.cardHeader}>PROMPT</Text>
+                        <Text
+                            selectable
+                            style={{ color: '#E2E8F0', fontSize: 13, lineHeight: 19 }}
+                        >
+                            {String(
+                                run.inputs?.brief ||
+                                run.inputs?.prompt ||
+                                run.inputs?.query
+                            )}
+                        </Text>
+                    </View>
+                )}
+
                 {/* Live Todo Checklist */}
                 {latestTodos.length > 0 && (
                     <View style={styles.card}>

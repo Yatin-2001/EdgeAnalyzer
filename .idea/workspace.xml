@@ -6,13 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="a200b66f-9d5e-4280-b810-e185de6677ab" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-code/app/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app-code/app/index.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-code/src/components/ConversationDrawer.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app-code/src/components/ConversationDrawer.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-code/src/screens/TelemetryInspectorScreen.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app-code/src/screens/TelemetryInspectorScreen.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-code/src/services/MeshClientService.ts" beforeDir="false" afterPath="$PROJECT_DIR$/app-code/src/services/MeshClientService.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/desktop-daemon/admin-ui/src/App.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/desktop-daemon/admin-ui/src/App.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/desktop-daemon/src/agents/AgentRoutes.ts" beforeDir="false" afterPath="$PROJECT_DIR$/desktop-daemon/src/agents/AgentRoutes.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/desktop-daemon/src/agents/AgentRunManager.ts" beforeDir="false" afterPath="$PROJECT_DIR$/desktop-daemon/src/agents/AgentRunManager.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-code/src/screens/agents/AgentRunScreen.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app-code/src/screens/agents/AgentRunScreen.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/AgentRunConsole.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/AgentRunConsole.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,33 +48,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cf.first.check.clang-format": "false",
-    "cidr.known.project.marker": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "version-3",
-    "ignore.virus.scanning.warn.message": "true",
-    "javascript.preferred.runtime.type.id": "node",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/gupta/Desktop/EdgeAnaLyzer",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "SQL Dialects",
-    "ts.external.directory.path": "C:\\Program Files\\JetBrains\\WebStorm 2026.2.1\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;version-3&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/gupta/Desktop/EdgeAnaLyzer&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;SQL Dialects&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\gupta\\Desktop\\EdgeAnaLyzer\\desktop-daemon\\admin-ui\\node_modules\\typescript\\lib&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\gupta\Desktop\EdgeAnaLyzer" />
@@ -137,7 +132,13 @@
       <workItem from="1795513005770" duration="2074000" />
       <workItem from="1795606612640" duration="12222000" />
       <workItem from="1795630198446" duration="2120000" />
-      <workItem from="1795681166220" duration="17597000" />
+      <workItem from="1795681166220" duration="17947000" />
+      <workItem from="1795772676330" duration="3124000" />
+      <workItem from="1795946219559" duration="9800000" />
+      <workItem from="1796043030280" duration="2351000" />
+      <workItem from="1796054649244" duration="642000" />
+      <workItem from="1796129368977" duration="232000" />
+      <workItem from="1796141241692" duration="4409000" />
     </task>
     <servers />
   </component>
@@ -145,62 +146,56 @@
     <option name="version" value="3" />
     <option name="exactExcludedFiles">
       <list>
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/DeviceTable.d.ts.map" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/PairingModal.d.ts" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/DeviceTable.d.ts" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/server.js.map" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/server.d.ts" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/server.d.ts.map" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/server.js" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/vite.config.js.map" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/vite.config.d.ts" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/vite.config.d.ts.map" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/vite.config.js" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mcp/MCPProtocol.d.ts.map" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mcp/MCPProtocol.js.map" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mcp/OllamaBridge.js.map" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mcp/OllamaBridge.d.ts.map" />
-        <option value="$PROJECT_DIR$/desktop-daemon/src/mcp/OllamaBridge.js" />
-        <option value="$PROJECT_DIR$/desktop-daemon/src/mcp/MCPProtocol.js" />
-        <option value="$PROJECT_DIR$/desktop-daemon/src/mcp/MCPProtocol.d.ts" />
-        <option value="$PROJECT_DIR$/desktop-daemon/src/mcp/OllamaBridge.d.ts" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/vite.config.js.map" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/vite.config.d.ts" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/vite.config.d.ts.map" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/vite.config.js" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/DiscoveryService.d.ts.map" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/DeviceStore.d.ts" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/SystemTelemetry.js.map" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/PairingManager.d.ts" />
-        <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/DeviceStore.js" />
-        <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/DeviceStore.js.map" />
-        <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/SystemTelemetry.js" />
-        <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/PairingManager.js.map" />
+        <option value="$PROJECT_DIR$/desktop-daemon/src/mcp/OllamaBridge.js" />
+        <option value="$PROJECT_DIR$/desktop-daemon/src/mcp/MCPProtocol.js" />
+        <option value="$PROJECT_DIR$/desktop-daemon/src/mcp/MCPProtocol.d.ts" />
+        <option value="$PROJECT_DIR$/desktop-daemon/src/mcp/OllamaBridge.d.ts" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/DiscoveryService.js" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/DiscoveryService.d.ts" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/DeviceStore.d.ts.map" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/DiscoveryService.js.map" />
+        <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/DeviceStore.js" />
+        <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/DeviceStore.js.map" />
+        <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/SystemTelemetry.js" />
+        <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/PairingManager.js.map" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/App.d.ts.map" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/main.d.ts" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/App.d.ts" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/PairingManager.js" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/PairingManager.d.ts.map" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/SystemTelemetry.d.ts.map" />
         <option value="$PROJECT_DIR$/desktop-daemon/src/mesh/SystemTelemetry.d.ts" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/App.d.ts.map" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/main.d.ts" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/App.d.ts" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/App.js" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/main.js.map" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/App.js.map" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/main.d.ts.map" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/main.js" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/hooks/useMeshAdmin.js" />
         <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/hooks/useMeshAdmin.d.ts" />
         <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/hooks/useMeshAdmin.d.ts.map" />
         <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/hooks/useMeshAdmin.js.map" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/OllamaModelShelf.js.map" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/DeviceTable.js.map" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/OllamaModelShelf.js" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/PairingModal.js.map" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/main.js.map" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/App.js.map" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/main.d.ts.map" />
         <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/PairingModal.d.ts.map" />
         <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/OllamaModelShelf.d.ts.map" />
         <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/OllamaModelShelf.d.ts" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/DeviceTable.js" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/DeviceTable.d.ts.map" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/PairingModal.d.ts" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/PairingModal.js" />
-        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/DeviceTable.d.ts" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/OllamaModelShelf.js.map" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/DeviceTable.js.map" />
+        <option value="$PROJECT_DIR$/desktop-daemon/admin-ui/src/components/PairingModal.js.map" />
       </list>
     </option>
   </component>

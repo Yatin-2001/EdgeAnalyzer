@@ -484,58 +484,79 @@ export function AgentRunConsole({
                     ) : (
                         <>
                             {/* Run Header */}
-                            <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-800">
-                                <div>
-                                    <div className="flex items-center gap-2.5 flex-wrap">
-                                        <h3 className="text-base font-bold text-slate-100">
-                                            {selectedRun.agentName || selectedRun.agentId}
-                                        </h3>
-                                        <span
-                                            className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${statusBadgeStyle(
-                                                selectedRun.status
-                                            )}`}
-                                        >
-                                            {selectedRun.status}
-                                        </span>
-                                        <span className="text-[11px] font-mono text-slate-400 bg-slate-950 px-2 py-0.5 rounded border border-slate-800">
-                                            {selectedRun.originClientId.startsWith('mobile:')
-                                                ? '📱 Mobile Origin'
-                                                : '💻 Admin UI Origin'}
-                                        </span>
+                            <div className="pb-4 border-b border-slate-800 space-y-3">
+                                <div className="flex flex-wrap items-start justify-between gap-3">
+                                    <div className="min-w-0 text-left">
+                                        <div className="flex items-center gap-2.5 flex-wrap">
+                                            <h3 className="text-base font-bold text-slate-100">
+                                                {selectedRun.agentName || selectedRun.agentId}
+                                            </h3>
+                                            <span
+                                                className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${statusBadgeStyle(
+                                                    selectedRun.status
+                                                )}`}
+                                            >
+                                                {selectedRun.status}
+                                            </span>
+                                            <span className="text-[11px] font-mono text-slate-400 bg-slate-950 px-2 py-0.5 rounded border border-slate-800">
+                                                {selectedRun.originClientId.startsWith('mobile:')
+                                                    ? '📱 Mobile Origin'
+                                                    : '💻 Admin UI Origin'}
+                                            </span>
+                                        </div>
+                                        <div className="text-[11px] font-mono text-slate-500 mt-1 flex flex-wrap gap-3">
+                                            <span>Run: {selectedRun.runId}</span>
+                                            <span>Trace: {selectedRun.traceId.slice(0, 16)}</span>
+                                            {selectedRun.pid && <span>PID: {selectedRun.pid}</span>}
+                                        </div>
                                     </div>
-                                    <div className="text-[11px] font-mono text-slate-500 mt-1 flex flex-wrap gap-3">
-                                        <span>Run: {selectedRun.runId}</span>
-                                        <span>Trace: {selectedRun.traceId.slice(0, 16)}</span>
-                                        {selectedRun.pid && <span>PID: {selectedRun.pid}</span>}
-                                    </div>
-                                </div>
 
-                                <div className="flex items-center gap-2">
-                                    <button
-                                        type="button"
-                                        onClick={() => onLoadRunEvents(selectedRun.runId, 0)}
-                                        className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-medium"
-                                    >
-                                        <RefreshCw className="w-3.5 h-3.5" />
-                                        Replay
-                                    </button>
-
-                                    {isRunActive && (
+                                    <div className="flex items-center gap-2 shrink-0">
                                         <button
                                             type="button"
-                                            disabled={isCancelling}
-                                            onClick={handleCancel}
-                                            className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-500 disabled:opacity-50 text-white text-xs font-semibold"
+                                            onClick={() => onLoadRunEvents(selectedRun.runId, 0)}
+                                            className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-medium"
                                         >
-                                            {isCancelling ? (
-                                                <Loader2 className="w-3.5 h-3.5 animate-spin" />
-                                            ) : (
-                                                <Square className="w-3 h-3 fill-current" />
-                                            )}
-                                            Stop Run
+                                            <RefreshCw className="w-3.5 h-3.5" />
+                                            Replay
                                         </button>
-                                    )}
+
+                                        {isRunActive && (
+                                            <button
+                                                type="button"
+                                                disabled={isCancelling}
+                                                onClick={handleCancel}
+                                                className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-500 disabled:opacity-50 text-white text-xs font-semibold"
+                                            >
+                                                {isCancelling ? (
+                                                    <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                                                ) : (
+                                                    <Square className="w-3 h-3 fill-current" />
+                                                )}
+                                                Stop Run
+                                            </button>
+                                        )}
+                                    </div>
                                 </div>
+
+                                {Boolean(
+                                    selectedRun.inputs?.brief ||
+                                    selectedRun.inputs?.prompt ||
+                                    selectedRun.inputs?.query
+                                ) && (
+                                    <div className="w-full text-left flex items-start gap-2.5 px-3 py-2.5 rounded-lg bg-slate-950/75 border border-slate-800">
+                                        <span className="shrink-0 mt-0.5 text-[10px] font-bold uppercase tracking-wider text-sky-400">
+                                            Prompt
+                                        </span>
+                                        <p className="text-xs text-slate-200 leading-relaxed whitespace-pre-wrap break-words m-0">
+                                            {String(
+                                                selectedRun.inputs?.brief ||
+                                                selectedRun.inputs?.prompt ||
+                                                selectedRun.inputs?.query
+                                            )}
+                                        </p>
+                                    </div>
+                                )}
                             </div>
 
                             {/* Inline Interrupt Action Card */}
@@ -557,7 +578,7 @@ export function AgentRunConsole({
 
                                     {pendingInterrupt.kind === 'hitl_approval' ? (
                                         <div className="space-y-3">
-                                            <p className="text-xs text-slate-200">
+                                            <p className="text-xs text-slate-200 whitespace-pre-wrap max-h-64 overflow-y-auto bg-slate-950/60 border border-slate-800/80 rounded-lg p-3">
                                                 {String(
                                                     pendingInterrupt.payload.message ||
                                                     'Review the proposed actions below before continuing.'
